@@ -1,5 +1,21 @@
 {
   "version": 2,
-  "licenses": [],
+  "licenses": [
+    {
+      "id": 1,
+      "hash": "300269a657c79e61bdad1e76f3bad4ab96e1a79fc2cb43afd61201da2827aa2f",
+      "mask": "82956132********QjUQI",
+      "status": "active",
+      "createdAt": "2026-12-23T08:42:00.907Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": 9288045624,
+        "username": null,
+        "name": "why",
+        "role": "OWNER"
+      }
+    }
+  ],
   "roles": {}
 }
