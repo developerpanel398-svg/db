@@ -15,6 +15,21 @@
         "name": "why",
         "role": "OWNER"
       }
+    },
+    {
+      "id": 2,
+      "hash": "67bc7de92013a3d32b0318b1a6cad49c3f598a0adadfc84c7d599b327e606327",
+      "mask": "82956132********cVHXk",
+      "status": "active",
+      "createdAt": "2026-12-23T08:50:11.859Z",
+      "expiresAt": "permanent",
+      "tokenType": "telegram_bot",
+      "by": {
+        "id": 9288045624,
+        "username": null,
+        "name": "why",
+        "role": "OWNER"
+      }
     }
   ],
   "roles": {}
